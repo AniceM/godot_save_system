@@ -1,0 +1,39 @@
+[
+	{ "location": "courtroom" },
+	{ "speaker": "Protagonist", "text": "(The courtroom... It feels different when it's this quiet.)" },
+	{ "speaker": "Phoenix", "text": "Thanks for coming early. It helps to have familiar faces around." },
+	{ "show_character": "Trucy", "expression": "confident" },
+	{ "speaker": "Trucy", "text": "It's kind of eerie before everyone arrives, isn't it?", "expression": "confident" },
+	{ "speaker": "Protagonist", "text": "A little. But I'm sure Phoenix has everything under control." },
+	{ "speaker": "Trucy", "text": "Daddy, do you ever get nervous before a trial?", "expression": "confident" },
+	{ "speaker": "Phoenix", "text": "Every single time. But that's what keeps me sharp.", "expression": "confident" },
+	{ "speaker": "Trucy", "text": "I think that's what makes you a great lawyer.", "expression": "happy" },
+	{ "speaker": "Phoenix", "text": "Thanks, Trucy. That means a lot." },
+	{ "speaker": "Protagonist", "text": "So, what's the game plan for today?" },
+	{ "speaker": "Phoenix", "text": "I've been thinking about two approaches...", "expression": "confident" },
+	{
+		"speaker": "Protagonist", "text": "What do you think would work best?",
+		"choices": [
+			{ "text": "Press the witness on their alibi.", "goto": "press_alibi" },
+			{ "text": "Present the contradictory evidence first.", "goto": "present_evidence" }
+		]
+	},
+	{ "anchor": "press_alibi" },
+	{ "speaker": "Protagonist", "text": "I'd go after the alibi. There are gaps we can exploit." },
+	{ "speaker": "Phoenix", "text": "Good thinking. The timeline doesn't hold up under scrutiny.", "expression": "confident" },
+	{ "speaker": "Trucy", "text": "The timeline doesn't add up at all! Great call!", "expression": "happy" },
+	{ "speaker": "Protagonist", "text": "If we can get them to contradict themselves, the rest falls into place." },
+	{ "goto": "trial_end" },
+	{ "anchor": "present_evidence" },
+	{ "speaker": "Protagonist", "text": "Lead with the evidence. Hit them with the facts right away." },
+	{ "speaker": "Phoenix", "text": "Bold. I like it. Sometimes the best defense is a strong offense.", "expression": "confident" },
+	{ "speaker": "Trucy", "text": "Show them we mean business!", "expression": "happy" },
+	{ "speaker": "Protagonist", "text": "Exactly. Don't give them time to build their narrative." },
+	{ "anchor": "trial_end" },
+	{ "speaker": "Trucy", "text": "I believe in you, Daddy. Go get 'em!", "expression": "happy" },
+	{ "speaker": "Phoenix", "text": "With you two cheering me on, how could I lose?", "expression": "confident" },
+	{ "speaker": "Protagonist", "text": "Go get 'em, Phoenix. We'll be right here." },
+	{ "speaker": "Phoenix", "text": "Alright... The trial is about to begin. Wish me luck." },
+	{ "speaker": "Trucy", "text": "You don't need luck. You've got the truth on your side!", "expression": "happy" },
+	{ "next_scene": "", "transition": "fade" }
+]

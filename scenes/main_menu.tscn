@@ -1,0 +1,358 @@
+[gd_scene format=3 uid="uid://c53i1gayvgnqg"]
+
+[ext_resource type="Script" uid="uid://c3rvnmxa4eebl" path="res://scripts/ui/main_menu.gd" id="1_ekxnf"]
+[ext_resource type="Theme" uid="uid://0ijqhbtj4ll8" path="res://resources/new_theme.tres" id="2_bqqt6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gubc5"]
+bg_color = Color(0, 0, 0, 0.34)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rt2n2"]
+bg_color = Color(0, 0, 0, 0.67)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+
+[sub_resource type="LabelSettings" id="LabelSettings_gubc5"]
+font_size = 25
+
+[sub_resource type="LabelSettings" id="LabelSettings_rt2n2"]
+font_size = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ekxnf"]
+bg_color = Color(1, 1, 1, 0.8)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bqqt6"]
+bg_color = Color(0.60038817, 0.60038817, 0.60038817, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+
+[node name="MainMenu" type="Control" unique_id=314797642]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ekxnf")
+
+[node name="Panel" type="Panel" parent="." unique_id=1859303184]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_gubc5")
+
+[node name="MainMenuPanel" type="PanelContainer" parent="." unique_id=117046457]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -237.0
+offset_top = -310.0
+offset_right = 237.0
+offset_bottom = 310.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_rt2n2")
+
+[node name="MarginContainer" type="MarginContainer" parent="MainMenuPanel" unique_id=83001328]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainMenuPanel/MarginContainer" unique_id=747960384]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="NicknamesOptions" type="VBoxContainer" parent="MainMenuPanel/MarginContainer/VBoxContainer" unique_id=65166754]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MainMenuPanel/MarginContainer/VBoxContainer/NicknamesOptions" unique_id=491803903]
+layout_mode = 2
+text = "Character Nicknames"
+label_settings = SubResource("LabelSettings_gubc5")
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainMenuPanel/MarginContainer/VBoxContainer/NicknamesOptions" unique_id=1852063262]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="MainMenuPanel/MarginContainer/VBoxContainer/NicknamesOptions/HBoxContainer" unique_id=672958825]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Protagonist:"
+label_settings = SubResource("LabelSettings_rt2n2")
+
+[node name="ProtagonistNameInput" type="LineEdit" parent="MainMenuPanel/MarginContainer/VBoxContainer/NicknamesOptions/HBoxContainer" unique_id=1963400847]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_ekxnf")
+text = "Apollo"
+max_length = 20
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MainMenuPanel/MarginContainer/VBoxContainer/NicknamesOptions" unique_id=1947802172]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="MainMenuPanel/MarginContainer/VBoxContainer/NicknamesOptions/HBoxContainer2" unique_id=235090314]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Phoenix:"
+label_settings = SubResource("LabelSettings_rt2n2")
+
+[node name="PhoenixNameInput" type="LineEdit" parent="MainMenuPanel/MarginContainer/VBoxContainer/NicknamesOptions/HBoxContainer2" unique_id=1707673870]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_ekxnf")
+text = "Phoenix"
+max_length = 20
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="MainMenuPanel/MarginContainer/VBoxContainer/NicknamesOptions" unique_id=1435577814]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="MainMenuPanel/MarginContainer/VBoxContainer/NicknamesOptions/HBoxContainer3" unique_id=1558925342]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Trucy:"
+label_settings = SubResource("LabelSettings_rt2n2")
+
+[node name="TrucyNameInput" type="LineEdit" parent="MainMenuPanel/MarginContainer/VBoxContainer/NicknamesOptions/HBoxContainer3" unique_id=698506861]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_ekxnf")
+text = "Trucy"
+max_length = 20
+
+[node name="ColorRect" type="ColorRect" parent="MainMenuPanel/MarginContainer/VBoxContainer" unique_id=545395999]
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+size_flags_vertical = 3
+color = Color(1, 1, 1, 0.5)
+
+[node name="UIOptions" type="VBoxContainer" parent="MainMenuPanel/MarginContainer/VBoxContainer" unique_id=1894328138]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MainMenuPanel/MarginContainer/VBoxContainer/UIOptions" unique_id=16281199]
+layout_mode = 2
+text = "UI Settings"
+label_settings = SubResource("LabelSettings_gubc5")
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainMenuPanel/MarginContainer/VBoxContainer/UIOptions" unique_id=1444476973]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="MainMenuPanel/MarginContainer/VBoxContainer/UIOptions/HBoxContainer" unique_id=1075053860]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "UI Color:"
+label_settings = SubResource("LabelSettings_rt2n2")
+
+[node name="ColorPickerButton" type="ColorPickerButton" parent="MainMenuPanel/MarginContainer/VBoxContainer/UIOptions/HBoxContainer" unique_id=1599572710]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(150, 50)
+layout_mode = 2
+text = "Change Color"
+color = Color(0.24313726, 0.3529412, 1, 1)
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MainMenuPanel/MarginContainer/VBoxContainer/UIOptions" unique_id=188191083]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="MainMenuPanel/MarginContainer/VBoxContainer/UIOptions/HBoxContainer2" unique_id=952699273]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Speaker Position:"
+label_settings = SubResource("LabelSettings_rt2n2")
+
+[node name="PositionOptionButton" type="OptionButton" parent="MainMenuPanel/MarginContainer/VBoxContainer/UIOptions/HBoxContainer2" unique_id=316998650]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+selected = 0
+item_count = 2
+popup/item_0/text = "Left"
+popup/item_0/id = 0
+popup/item_1/text = "Right"
+popup/item_1/id = 1
+
+[node name="ColorRect2" type="ColorRect" parent="MainMenuPanel/MarginContainer/VBoxContainer" unique_id=65874273]
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+size_flags_vertical = 3
+color = Color(1, 1, 1, 0.5)
+
+[node name="SaveLoadOptions" type="VBoxContainer" parent="MainMenuPanel/MarginContainer/VBoxContainer" unique_id=939103421]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MainMenuPanel/MarginContainer/VBoxContainer/SaveLoadOptions" unique_id=1779299227]
+layout_mode = 2
+text = "Save / Load"
+label_settings = SubResource("LabelSettings_gubc5")
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainMenuPanel/MarginContainer/VBoxContainer/SaveLoadOptions" unique_id=608777766]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="SaveButton" type="Button" parent="MainMenuPanel/MarginContainer/VBoxContainer/SaveLoadOptions/HBoxContainer" unique_id=1070445779]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_bqqt6")
+theme_override_font_sizes/font_size = 25
+text = "Save"
+
+[node name="LoadButton" type="Button" parent="MainMenuPanel/MarginContainer/VBoxContainer/SaveLoadOptions/HBoxContainer" unique_id=837170263]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_bqqt6")
+theme_override_font_sizes/font_size = 25
+text = "Load"
+
+[node name="ColorRect3" type="ColorRect" parent="MainMenuPanel/MarginContainer/VBoxContainer" unique_id=656958530]
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+size_flags_vertical = 3
+color = Color(1, 1, 1, 0.5)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainMenuPanel/MarginContainer/VBoxContainer" unique_id=1828744479]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="BackButton" type="Button" parent="MainMenuPanel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=2123202634]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_bqqt6")
+theme_override_font_sizes/font_size = 25
+text = "Back"
+
+[node name="QuitButton" type="Button" parent="MainMenuPanel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1949075489]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_bqqt6")
+theme_override_font_sizes/font_size = 25
+text = "Quit"
+
+[node name="SaveLoadPanel" type="PanelContainer" parent="." unique_id=342352091]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -134.0
+offset_top = -162.5
+offset_right = 134.0
+offset_bottom = 162.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_rt2n2")
+
+[node name="MarginContainer" type="MarginContainer" parent="SaveLoadPanel" unique_id=1746893524]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SaveLoadPanel/MarginContainer" unique_id=101770642]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="SaveLoadTitle" type="Label" parent="SaveLoadPanel/MarginContainer/VBoxContainer" unique_id=7727997]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Save"
+label_settings = SubResource("LabelSettings_gubc5")
+horizontal_alignment = 1
+
+[node name="Panel" type="PanelContainer" parent="SaveLoadPanel/MarginContainer/VBoxContainer" unique_id=2001392153]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_bqqt6")
+
+[node name="MarginContainer" type="MarginContainer" parent="SaveLoadPanel/MarginContainer/VBoxContainer/Panel" unique_id=1802561566]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SaveLoadPanel/MarginContainer/VBoxContainer/Panel/MarginContainer" unique_id=1062229380]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="Slot1Button" type="Button" parent="SaveLoadPanel/MarginContainer/VBoxContainer/Panel/MarginContainer/VBoxContainer" unique_id=999988562]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_bqqt6")
+theme_override_font_sizes/font_size = 25
+text = "Slot 1"
+
+[node name="Slot2Button" type="Button" parent="SaveLoadPanel/MarginContainer/VBoxContainer/Panel/MarginContainer/VBoxContainer" unique_id=1542200750]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_bqqt6")
+theme_override_font_sizes/font_size = 25
+text = "Slot 2"
+
+[node name="Slot3Button" type="Button" parent="SaveLoadPanel/MarginContainer/VBoxContainer/Panel/MarginContainer/VBoxContainer" unique_id=1637199346]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_bqqt6")
+theme_override_font_sizes/font_size = 25
+text = "Slot 3"
+
+[node name="SaveBackButton" type="Button" parent="SaveLoadPanel/MarginContainer/VBoxContainer" unique_id=1616410303]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("2_bqqt6")
+theme_override_font_sizes/font_size = 25
+text = "Back"

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" format=3 uid="uid://co6ds62hbmea5"]
+
+[sub_resource type="GDScript" id="rogue_script"]
+script/source = "extends Resource
+
+func _init():
+	# This code runs automatically when the resource is loaded!
+	# In a real attack, this could delete files, steal data, or worse.
+	print(\"\")
+	print(\"========================================\")
+	print(\"  YOU'VE BEEN HACKED!\")
+	print(\"  This is a rogue .tres save file.\")
+	print(\"  A script embedded in this resource\")
+	print(\"  executed code just by being loaded.\")
+	print(\"========================================\")
+	print(\"\")
+"
+
+[resource]
+script = SubResource("rogue_script")

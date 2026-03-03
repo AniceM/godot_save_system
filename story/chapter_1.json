@@ -1,0 +1,40 @@
+[
+	{ "location": "office" },
+	{ "speaker": "Phoenix", "text": "Trucy, have you seen my case files? I left them on the desk this morning." },
+	{ "speaker": "Trucy", "text": "Hmm, case files? I might have seen them...", "expression": "confident" },
+	{ "speaker": "Protagonist", "text": "(Those two are at it again...)" },
+	{ "speaker": "Phoenix", "text": "This is serious. The trial is tomorrow and I need those documents." },
+	{ "speaker": "Trucy", "text": "Relax, Daddy! I'm sure they're around here somewhere.", "expression": "happy" },
+	{ "speaker": "Trucy", "text": "Oh wait... I think I used one of them for a magic trick earlier.", "expression": "confident" },
+	{ "speaker": "Phoenix", "text": "You WHAT?!", "expression": "confident" },
+	{ "speaker": "Trucy", "text": "Just kidding! They're right here, under Mr. Hat.", "expression": "happy" },
+	{ "show_character": "Phoenix", "expression": "confident" },
+	{ "speaker": "Phoenix", "text": "Trucy, please don't joke about that. My heart can't take it.", "expression": "confident" },
+	{ "speaker": "Protagonist", "text": "(I should probably help them out before things get worse.)" },
+	{ "speaker": "Trucy", "text": "Hey, since we're all here... can we help review the case?", "expression": "happy" },
+	{
+		"speaker": "Protagonist", "text": "What do you think? Should we help Phoenix with the case files?",
+		"choices": [
+			{ "text": "Sure, let's all review it together.", "goto": "accept_help" },
+			{ "text": "Let Phoenix handle it, he's the lawyer.", "goto": "decline_help" }
+		]
+	},
+	{ "anchor": "accept_help" },
+	{ "speaker": "Protagonist", "text": "I think we should help. Three heads are better than one." },
+	{ "speaker": "Trucy", "text": "Yay! Teamwork!", "expression": "happy" },
+	{ "speaker": "Phoenix", "text": "Alright, let's look at the evidence list first." },
+	{ "speaker": "Trucy", "text": "Ooh, this witness testimony looks suspicious. See this part?", "expression": "confident" },
+	{ "speaker": "Phoenix", "text": "Good eye, Trucy. That contradiction could be the key to the whole case.", "expression": "confident" },
+	{ "speaker": "Protagonist", "text": "Nice catch. That timeline doesn't add up at all." },
+	{ "goto": "end" },
+	{ "anchor": "decline_help" },
+	{ "speaker": "Protagonist", "text": "I think Phoenix has this covered. He is a veteran, after all." },
+	{ "speaker": "Trucy", "text": "Aww, okay... I'll go practice my magic then.", "expression": "confident" },
+	{ "speaker": "Phoenix", "text": "Thanks for the vote of confidence. I'll manage." },
+	{ "speaker": "Protagonist", "text": "(I hope he'll be alright. That case looks tough.)" },
+	{ "anchor": "end" },
+	{ "speaker": "Phoenix", "text": "It's getting late. We should head to the courthouse early tomorrow." },
+	{ "speaker": "Trucy", "text": "Right! Big day tomorrow. Let's do our best!", "expression": "happy" },
+	{ "speaker": "Protagonist", "text": "Good luck tomorrow, Phoenix. We'll be there." },
+	{ "next_scene": "chapter_2", "transition": "fade" }
+]

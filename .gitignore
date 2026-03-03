@@ -1,0 +1,9 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Docs
+docs/
+
+# OS files
+.DS_Store

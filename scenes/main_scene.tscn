@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://c54xoasq3ce5p"]
+
+[ext_resource type="Script" uid="uid://bgonr82k8frfh" path="res://scripts/scenes/main_scene.gd" id="1_ch7nd"]
+[ext_resource type="AudioStream" uid="uid://yxfqtrncexou" path="res://assets/sounds/sfx-dink.wav" id="2_3qb0x"]
+[ext_resource type="Texture2D" uid="uid://dltijc8rdea0i" path="res://assets/images/courtroom.png" id="2_ul06b"]
+[ext_resource type="PackedScene" uid="uid://cyfr4j6blwmvc" path="res://scenes/character.tscn" id="3_yitvb"]
+[ext_resource type="PackedScene" uid="uid://38xrgg0ehth7" path="res://scenes/dialog_ui.tscn" id="4_puevi"]
+[ext_resource type="PackedScene" uid="uid://c53i1gayvgnqg" path="res://scenes/main_menu.tscn" id="6_rt2n2"]
+
+[node name="MainScene" type="Node2D" unique_id=256750009]
+script = ExtResource("1_ch7nd")
+
+[node name="NextSentenceSound" type="AudioStreamPlayer" parent="." unique_id=920123410]
+unique_name_in_owner = true
+stream = ExtResource("2_3qb0x")
+
+[node name="BackgroundLayer" type="CanvasLayer" parent="." unique_id=2024204985]
+layer = -1
+
+[node name="Background" type="TextureRect" parent="BackgroundLayer" unique_id=618935074]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ul06b")
+
+[node name="GameUILayer" type="CanvasLayer" parent="." unique_id=1277268150]
+
+[node name="Control" type="Control" parent="GameUILayer" unique_id=1647952993]
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+metadata/_edit_lock_ = true
+
+[node name="CharacterSprite" parent="GameUILayer/Control" unique_id=1917855911 instance=ExtResource("3_yitvb")]
+unique_name_in_owner = true
+position = Vector2(0, -287.585)
+scale = Vector2(0.767, 0.767)
+metadata/_edit_lock_ = true
+
+[node name="DialogUI" parent="GameUILayer" unique_id=1765077075 instance=ExtResource("4_puevi")]
+unique_name_in_owner = true
+metadata/_edit_lock_ = true
+
+[node name="MainMenuLayer" type="CanvasLayer" parent="." unique_id=1092492988]
+
+[node name="MainMenu" parent="MainMenuLayer" unique_id=314797642 instance=ExtResource("6_rt2n2")]
+unique_name_in_owner = true
+visible = false

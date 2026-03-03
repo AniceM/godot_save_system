@@ -1,0 +1,122 @@
+[gd_scene format=3 uid="uid://dmt0k467t4863"]
+
+[ext_resource type="Texture2D" uid="uid://c6ecddjd17dcj" path="res://assets/images/title_screen.png" id="1_fgkus"]
+[ext_resource type="Script" uid="uid://crnlr5wy10utv" path="res://scripts/scenes/title_screen.gd" id="1_s4lrb"]
+[ext_resource type="Theme" uid="uid://0ijqhbtj4ll8" path="res://resources/new_theme.tres" id="3_mgrm8"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_s4lrb"]
+font_size = 30
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s4lrb"]
+bg_color = Color(0.2901961, 0.7372549, 0.73333335, 0.56078434)
+
+[node name="TitleScreen" type="Node2D" unique_id=1148507677]
+script = ExtResource("1_s4lrb")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1194368548]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=28755695]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_fgkus")
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=2014243322]
+
+[node name="CenterContainer" type="CenterContainer" parent="CanvasLayer2" unique_id=1530045357]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_mgrm8")
+
+[node name="TitleMenu" type="VBoxContainer" parent="CanvasLayer2/CenterContainer" unique_id=2020752184]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 80
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer2/CenterContainer/TitleMenu" unique_id=690578954]
+custom_minimum_size = Vector2(600, 200)
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/normal_font_size = 50
+text = "My Adventure Visual Novel Game"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer2/CenterContainer/TitleMenu" unique_id=1046952241]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="NewGameButton" type="Button" parent="CanvasLayer2/CenterContainer/TitleMenu/VBoxContainer" unique_id=1826216275]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "New Game"
+
+[node name="LoadGameButton" type="Button" parent="CanvasLayer2/CenterContainer/TitleMenu/VBoxContainer" unique_id=142162579]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Load Game"
+
+[node name="QuitButton" type="Button" parent="CanvasLayer2/CenterContainer/TitleMenu/VBoxContainer" unique_id=1767269871]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Quit"
+
+[node name="NameInputPanel" type="PanelContainer" parent="CanvasLayer2/CenterContainer" unique_id=427073121]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer2/CenterContainer/NameInputPanel" unique_id=672238635]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="CanvasLayer2/CenterContainer/NameInputPanel/VBoxContainer" unique_id=1838484510]
+layout_mode = 2
+text = "Enter the protagonist's name:"
+label_settings = SubResource("LabelSettings_s4lrb")
+
+[node name="NameInput" type="LineEdit" parent="CanvasLayer2/CenterContainer/NameInputPanel/VBoxContainer" unique_id=2092316639]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_s4lrb")
+text = "Apollo"
+alignment = 1
+max_length = 20
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer2/CenterContainer/NameInputPanel/VBoxContainer" unique_id=131635811]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="ContinueButton" type="Button" parent="CanvasLayer2/CenterContainer/NameInputPanel/VBoxContainer/HBoxContainer" unique_id=172400]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Confirm"
+
+[node name="BackButton" type="Button" parent="CanvasLayer2/CenterContainer/NameInputPanel/VBoxContainer/HBoxContainer" unique_id=1135541488]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Back"
